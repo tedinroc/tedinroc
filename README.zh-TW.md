@@ -51,7 +51,7 @@
 
 ## 我的開發方式
 
-我負責系統設計、程式碼審查、測試及部署，大部分程式碼由 Claude Code 與 Codex 撰寫。如果遇到展示無法運作，歡迎到對應的儲存庫開 issue，附上重現步驟。
+我負責系統架構設計、核心邏輯審查、確定性測試與故障注入驗證，並在部署前逐一檢視每個變更。我會在開發流程中搭配 AI coding agents（Claude Code、Codex）加速實作，也因此特別重視可重現的基準測試、對抗式程式碼審查，以及定位大模型在程式碼與中英文輸出中的細微失敗模式。如果遇到展示無法運作，歡迎到對應的儲存庫開 issue，附上重現步驟。
 
 [作品集](https://tedinroc.github.io/zh.html) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc)
 

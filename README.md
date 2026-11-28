@@ -51,7 +51,7 @@ Compare the original scene from *Tears of Steel* with a version that adds audio 
 
 ## How I build
 
-I design the systems, review the code, run the tests and deploy the demos. Claude Code and Codex write most of the implementation. If a demo breaks, an issue in its repository with steps to reproduce it is welcome.
+I architect the systems, write and audit critical paths, build deterministic test and fault-injection harnesses, and review every diff before shipping. I actively use AI coding agents (Claude Code, Codex) in my workflow—which also drives my focus on reproducible benchmarks, adversarial code review, and catching subtle LLM failure modes in code and Mandarin/English outputs. If a demo breaks, an issue in its repository with steps to reproduce it is welcome.
 
 [Portfolio](https://tedinroc.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc)
 
