@@ -33,6 +33,9 @@ Compare the original scene from *Tears of Steel* with a version that adds audio 
 
 ## Recent work
 
+- <a name="civicairlock"></a>**CivicAirlock Commons.** Wraps any standard MCP `stdio` server in a zero-dependency local intent firewall with bilingual WCAG 2.2 AA human veto and offline-verifiable SHA-256 audit receipts (36/36 red-team scenarios pass, <0.3 ms median rule latency). [Try the verifier](https://civicairlock.pages.dev/) · [Code](https://github.com/tedinroc/civicairlock)
+- <a name="clawfence"></a>**ClawFence.** An OpenClaw plugin that checks every tool call against a task-derived intent card and escalates ambiguous actions to a one-tap arbiter with hash-chained audit logs. [Release & demo](https://github.com/tedinroc/clawfence/releases/tag/v0.1.0) · [Code](https://github.com/tedinroc/clawfence)
+- <a name="gapcaster-small"></a>**GapCaster Small.** Active continuation of GapCaster on ≤10B open models (`Qwen3.5-9B`, `Qwen3-VL-8B`, and `Qwen3-TTS-1.7B`) with Taiwanese Mandarin narration and a local Describer Web Studio. [Project page](https://tedinroc.github.io/gapcaster-small/) · [Listening pilot](https://ad-listen.pages.dev/) · [Code](https://github.com/tedinroc/gapcaster-small)
 - <a name="try-zerodrain-on-testnet"></a>**ZeroDrain.** Change the withdrawal address and watch the vault refuse it. Once the circuit breaker trips, a previously enrolled passkey can release funds only to a preset recovery address. [Try it on testnet](https://zerodrain-monad.pages.dev/) · [Code](https://github.com/tedinroc/zerodrain-monad)
 - <a name="watch-the-hongbao-demo"></a>**Hongbao.** Friends open a group-chat link to claim equal shares of an MUSD red packet. The two-minute film follows a real transfer in the capped Mezo mainnet beta, including BTC for gas. [Watch the film](https://hongbao.trytry.net/video/) · [Code](https://github.com/tedinroc/hongbao)
 
@@ -51,8 +54,8 @@ Compare the original scene from *Tears of Steel* with a version that adds audio 
 
 ## How I build
 
-I architect the systems, write and audit critical paths, build deterministic test and fault-injection harnesses, and review every diff before shipping. I actively use AI coding agents (Claude Code, Codex) in my workflow—which also drives my focus on reproducible benchmarks, adversarial code review, and catching subtle LLM failure modes in code and Mandarin/English outputs. If a demo breaks, an issue in its repository with steps to reproduce it is welcome.
+I architect the systems, write and audit critical paths, build deterministic test and fault-injection harnesses, and review every diff before shipping. I actively use AI coding agents (Claude Code, Codex, Qoder) in my workflow—which also drives my focus on reproducible benchmarks, adversarial code review, and catching subtle LLM failure modes in code and Mandarin/English outputs. If a demo breaks, an issue in its repository with steps to reproduce it is welcome.
 
-[Portfolio](https://tedinroc.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc)
+[Portfolio](https://tedinroc.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc) · [tedinroc@gmail.com](mailto:tedinroc@gmail.com)
 
 [Cover spectrogram from GapCaster’s AD006 narration](https://github.com/tedinroc/gapcaster/blob/main/samples/tears-of-steel-0-140/lines/AD006.wav) · [Portfolio image credits](https://tedinroc.github.io/assets/portfolio/credits.txt)

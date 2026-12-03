@@ -33,6 +33,9 @@
 
 ## 近期作品
 
+- <a name="civicairlock"></a>**CivicAirlock Commons**。零相依本地 MCP `stdio` 意圖防火牆代理，提供中英雙語 WCAG 2.2 AA 人工否決介面與可離線驗證的 SHA-256 稽核收據（36/36 紅隊場景全數通過，規則判定中位數延遲 <0.3 ms）。[線上驗證頁](https://civicairlock.pages.dev/) · [原始碼](https://github.com/tedinroc/civicairlock)
+- <a name="clawfence"></a>**ClawFence**。面向 OpenClaw 的工具呼叫意圖防火牆外掛，依任務範圍即時裁決工具呼叫，遇模糊操作則送交單鍵仲裁器並寫入雜湊鏈稽核日誌。[發布版與示範](https://github.com/tedinroc/clawfence/releases/tag/v0.1.0) · [原始碼](https://github.com/tedinroc/clawfence)
+- <a name="gapcaster-small"></a>**GapCaster Small**。GapCaster 的持續開發版本，以 ≤10B 開源模型（`Qwen3.5-9B`、`Qwen3-VL-8B` 與 `Qwen3-TTS-1.7B`）離線產生台灣華語與英語口述影像，內建本地 Web 審稿工作台。[專案頁](https://tedinroc.github.io/gapcaster-small/) · [盲人／低視能試聽計畫](https://ad-listen.pages.dev/) · [原始碼](https://github.com/tedinroc/gapcaster-small)
 - <a name="試用-zerodrain-零盜盾"></a>**ZeroDrain 零盜盾**。試著更改提款地址，看金庫如何拒絕這筆交易。斷路器啟動後，只有事先登記的通行密鑰能授權提款，款項也只能匯往預設的復原地址。[操作測試網展示](https://zerodrain-monad.pages.dev/) · [原始碼](https://github.com/tedinroc/zerodrain-monad)
 - <a name="看-hongbao-紅包示範"></a>**Hongbao 紅包**。朋友點開群組連結就能平分 MUSD 紅包。兩分鐘的影片記錄一筆真實的 Mezo 主網轉帳，領紅包的人也會拿到支付手續費用的 BTC。目前主網測試版設有額度上限。[看兩分鐘影片](https://hongbao.trytry.net/video/) · [原始碼](https://github.com/tedinroc/hongbao)
 
@@ -51,8 +54,8 @@
 
 ## 我的開發方式
 
-我負責系統架構設計、核心邏輯審查、確定性測試與故障注入驗證，並在部署前逐一檢視每個變更。我會在開發流程中搭配 AI coding agents（Claude Code、Codex）加速實作，也因此特別重視可重現的基準測試、對抗式程式碼審查，以及定位大模型在程式碼與中英文輸出中的細微失敗模式。如果遇到展示無法運作，歡迎到對應的儲存庫開 issue，附上重現步驟。
+我負責系統架構設計、核心邏輯審查、確定性測試與故障注入驗證，並在部署前逐一檢視每個變更。我會在開發流程中搭配 AI coding agents（Claude Code、Codex、Qoder）加速實作，也因此特別重視可重現的基準測試、對抗式程式碼審查，以及定位大模型在程式碼與中英文輸出中的細微失敗模式。如果遇到展示無法運作，歡迎到對應的儲存庫開 issue，附上重現步驟。
 
-[作品集](https://tedinroc.github.io/zh.html) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc)
+[作品集](https://tedinroc.github.io/zh.html) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc) · [tedinroc@gmail.com](mailto:tedinroc@gmail.com)
 
 [封面頻譜取自 GapCaster 的 AD006 旁白](https://github.com/tedinroc/gapcaster/blob/main/samples/tears-of-steel-0-140/lines/AD006.wav) · [作品集影像來源](https://tedinroc.github.io/assets/portfolio/credits.txt)
