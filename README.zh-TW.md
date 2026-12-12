@@ -1,4 +1,4 @@
-[![Ted Chen • AI 系統工程師 • 語音 AI 與 AI 代理安全](https://raw.githubusercontent.com/tedinroc/tedinroc/1bf61363cbd8630d16aed2443ace27eee06136b7/github-hero.png?v=ad006)](https://tedinroc.github.io/zh.html)
+[![Ted Chen，台灣軟體工程師，語音 AI 與 AI 代理安全，5.01 秒的 GapCaster 旁白](https://raw.githubusercontent.com/tedinroc/tedinroc/cf1acfbd38f1b7ac45346431f476cb68e52a09b0/github-hero.png?v=ad006)](https://tedinroc.github.io/zh.html)
 
 [**試聽 GapCaster**](https://tedinroc.github.io/gapcaster-trial/demo/#h-watch) · [原始碼](https://github.com/tedinroc/gapcaster) · [成果](#user-content-recognition) · [English](https://github.com/tedinroc)
 

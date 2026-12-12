@@ -1,4 +1,4 @@
-[![Ted Chen • AI systems engineer • Voice AI and agent safety](https://raw.githubusercontent.com/tedinroc/tedinroc/1bf61363cbd8630d16aed2443ace27eee06136b7/github-hero.png?v=ad006)](https://tedinroc.github.io/)
+[![Ted Chen, Software engineer in Taiwan, Voice AI & agent safety, 5.01 seconds of GapCaster narration](https://raw.githubusercontent.com/tedinroc/tedinroc/cf1acfbd38f1b7ac45346431f476cb68e52a09b0/github-hero.png?v=ad006)](https://tedinroc.github.io/)
 
 [**Play GapCaster**](https://tedinroc.github.io/gapcaster-trial/demo/#h-watch) · [Code](https://github.com/tedinroc/gapcaster) · [Results](#user-content-recognition) · [繁體中文](https://github.com/tedinroc/tedinroc/blob/main/README.zh-TW.md)
 
