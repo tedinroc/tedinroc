@@ -14,7 +14,7 @@ How much can you describe before the next actor speaks? In the first 82 seconds 
 
 <a name="gapcaster-small"></a>
 
-I’m now working on **[GapCaster Small](https://github.com/tedinroc/gapcaster-small)**, which runs offline on a laptop in English and Taiwanese Mandarin. One scene in *Grandma’s Words* shows why I check the drafts. When a cookie tin opens, the 8B model describes butter cookies. The 9B model picks out the blister pack of pills in the man’s hand.
+I’m now working on **[GapCaster Small](https://github.com/tedinroc/gapcaster-small)**, which runs offline on a laptop in English and Taiwanese Mandarin. At 1:35 in *Grandma’s Words*, the 8B model says the tin opens to reveal butter cookies. The 9B model just describes two hands opening the lid. At 1:41, both models identify a blister pack of pills.
 
 [Compare the two cuts](https://tedinroc.github.io/gapcaster-small/#sample) · [8B notes](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh.csv) · [9B notes](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh_9b.csv)
 

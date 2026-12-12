@@ -14,7 +14,7 @@
 
 <a name="gapcaster-small"></a>
 
-我最近在做 **[GapCaster Small](https://github.com/tedinroc/gapcaster-small)**，用筆電就能離線產生英語和台灣華語旁白。我用《阿嬤的話》測試時，餅乾鐵盒一打開，8B 模型就說裡頭裝著奶油餅乾。換成 9B 模型，才認出男子手上拿的是一排藥。
+我最近在做 **[GapCaster Small](https://github.com/tedinroc/gapcaster-small)**，用筆電就能離線產生英語和台灣華語旁白。《阿嬤的話》播到 1 分 35 秒，鐵盒打開了。8B 模型說裡面有奶油餅乾，9B 模型只描述雙手打開盒蓋。到了 1 分 41 秒，兩個模型都認出了藥排。
 
 [比較原片與口述版](https://tedinroc.github.io/gapcaster-small/zh.html#sample) · [8B 紀錄](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh.csv) · [9B 紀錄](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh_9b.csv)
 
