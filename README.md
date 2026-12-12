@@ -1,20 +1,40 @@
-[![Ted Chen, independent engineer in Taiwan working on voice AI and onchain safety. A spectrogram shows 4.07 seconds of GapCaster audio description.](https://raw.githubusercontent.com/tedinroc/tedinroc/0c492d85512375c87c0320a5323c6a775fb05982/github-hero.png)](https://tedinroc.github.io/)
+[![Ted Chen • AI systems engineer • Voice AI and agent safety](https://raw.githubusercontent.com/tedinroc/tedinroc/1bf61363cbd8630d16aed2443ace27eee06136b7/github-hero.png?v=ad006)](https://tedinroc.github.io/)
 
-[Try Eleven Seconds](https://tedinroc.github.io/eleven-seconds-arena/) · [Hear GapCaster](https://tedinroc.github.io/gapcaster/#sample) · [2026 results](#user-content-recognition) · [繁體中文](README.zh-TW.md)
+[**Play GapCaster**](https://tedinroc.github.io/gapcaster-trial/demo/#h-watch) · [Code](https://github.com/tedinroc/gapcaster) · [Results](#user-content-recognition) · [繁體中文](https://github.com/tedinroc/tedinroc/blob/main/README.zh-TW.md)
 
-I’m Ted, an independent engineer in Taiwan. I build voice tools that run on a laptop and onchain systems that give people time to stop a bad transaction. Here are two you can try.
-
-<a name="eleven-seconds"></a>
-
-## Eleven Seconds · Stop a contract upgrade
-
-Propose an upgrade on Monad testnet. Three independently keyed sentinels get 30 blocks to check it. Any one can veto an upgrade that breaks its safety rules. [Try the arena](https://tedinroc.github.io/eleven-seconds-arena/) · [Read the code](https://github.com/tedinroc/eleven-seconds) · [Competition entry](https://mojo.devnads.com/projects/409)
+I’m Ted Chen, an independent engineer in Taiwan. I build audio description tools for blind and low-vision moviegoers. My other projects give people a say in what AI agents can do with their data.
 
 <a name="gapcaster"></a>
 
-## GapCaster · Hear what happens between lines
+## GapCaster
 
-Compare the original scene from *Tears of Steel* with a version that adds audio description. GapCaster runs offline and measures each spoken line. In one 2.75-second gap, it sped up a 2.78-second line to play in 2.64 seconds. A reviewer can check each line against its source. [Compare the two cuts](https://tedinroc.github.io/gapcaster/#sample) · [Play the described clip](https://github.com/tedinroc/gapcaster/blob/main/samples/tears-of-steel-0-140/clip_with_ad.mp4) · [Inspect the code and timing data](https://github.com/tedinroc/gapcaster)
+How much can you describe before the next actor speaks? In the first 82 seconds of *Tears of Steel*, seven of GapCaster’s nine lines of narration fit in the pauses between lines of dialogue on the first try. It rewrote the other two until they fit. You can play each line against the scene and edit it.
+
+[Review the nine lines](https://tedinroc.github.io/gapcaster-trial/demo/review.html) · [Full-film benchmarks](https://github.com/tedinroc/gapcaster/tree/main/results/stage2-rc1#headline-numbers-row-by-row)
+
+<a name="gapcaster-small"></a>
+
+I’m now working on **[GapCaster Small](https://github.com/tedinroc/gapcaster-small)**, which runs offline on a laptop in English and Taiwanese Mandarin. One scene in *Grandma’s Words* shows why I check the drafts. When a cookie tin opens, the 8B model describes butter cookies. The 9B model picks out the blister pack of pills in the man’s hand.
+
+[Compare the two cuts](https://tedinroc.github.io/gapcaster-small/#sample) · [8B notes](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh.csv) · [9B notes](https://github.com/tedinroc/gapcaster-small/blob/main/eval/spotcheck_grandma_words_0-140_zh_9b.csv)
+
+<a name="civicairlock"></a>
+
+## CivicAirlock Commons
+
+In my demo, a nonprofit asks an AI agent to summarize grant applications. One file contains a hidden instruction to read a confidential list of people receiving aid.
+
+I put CivicAirlock between the agent and its MCP tools. Of seven requests, three go through and three get blocked, including the one for the list. A request to delete the original file needs human approval.
+
+[Check the audit receipt](https://civicairlock.pages.dev/#receipt) · [Reproduce the test](https://github.com/tedinroc/civicairlock#measured-results-reproducible-locally)
+
+<a name="eleven-seconds"></a>
+
+## Eleven Seconds
+
+On Monad testnet, I gave three independent monitors 30 blocks to check a contract upgrade. Any one can veto it. In the recorded test, the monitors stopped all three unsafe upgrades in **three to four blocks** and let the valid upgrade through. AI explains the result after the decision.
+
+[Try the arena](https://tedinroc.github.io/eleven-seconds-arena/) · [Check the transactions](https://github.com/tedinroc/eleven-seconds#measured-on-monad-testnet-venue-network-2026-10-17) · [Source code](https://github.com/tedinroc/eleven-seconds)
 
 <a name="recognition"></a>
 
@@ -22,40 +42,46 @@ Compare the original scene from *Tears of Steel* with a version that adds audio 
 
 | Project | Result and record |
 | --- | --- |
-| Eleven Seconds | [1st place · Monad Blitz Shanghai V3](https://mojo.devnads.com/events/17?tab=showcase) |
-| Upgrade Airlock | [2nd place · ETH Shenzhen 2026](https://github.com/tedinroc/upgrade-airlock#readme) |
-| ZeroDrain | [2nd place · Monad Blitz Guangzhou](https://mojo.devnads.com/events/18?tab=showcase) |
-| Isotherm | [2nd in MetaMask’s Best Agent Wallet Plugin category · Monad Metropolis](https://x.com/monad/status/2120551113610953111) · [Award record](https://github.com/tedinroc/isotherm/blob/main/docs/awards/metropolis-metamask-bounty.png) |
-| GapCaster | [Finalist, High-Efficiency Development (International Online) · ASUS UGen AI League 2026](https://contest.bhuntr.com/en/39jg9vimiynrhlksze/article/4517/) |
-| Hongbao | [Selected for a Wave 2 grant · Mezo Buildathon](https://api.akindo.io/public/wave-hacks/OVOO0gdrVU8379D10/waves/WjDnR6LJaSBkVkQz/submission-summaries?page=1&limit=5&keyword=Hongbao) · [Project entry](https://app.akindo.io/communities/NmgM6k04KCdvpAZ8N/products/Pv1eeQQOVTgXBxv4) |
+| [Eleven Seconds](https://mojo.devnads.com/projects/409) | **1st** · [Monad Blitz Shanghai V3](https://mojo.devnads.com/events/17?tab=showcase) |
+| [Upgrade Airlock](https://github.com/tedinroc/upgrade-airlock) | **2nd** · [ETH Shenzhen 2026](https://github.com/tedinroc/upgrade-airlock/blob/main/README.md#upgrade-airlock) |
+| [ZeroDrain](https://github.com/tedinroc/zerodrain-monad) | **2nd** · [Monad Blitz Guangzhou](https://mojo.devnads.com/events/18?tab=showcase) |
+| [Isotherm](https://github.com/tedinroc/isotherm) | **2nd in MetaMask’s Best Agent Wallet Plugin category** · [Monad Metropolis](https://x.com/monad/status/2120551113610953111) |
+| [GapCaster](https://github.com/tedinroc/gapcaster) | **Finalist** · [ASUS UGen AI League](https://contest.bhuntr.com/en/39jg9vimiynrhlksze/article/4517/) · High-Efficiency Development (International Online) |
+| [Hongbao](https://github.com/tedinroc/hongbao) | **Selected for a Wave 2 grant** · [Mezo Buildathon](https://api.akindo.io/public/wave-hacks/OVOO0gdrVU8379D10/waves/WjDnR6LJaSBkVkQz/submission-summaries?page=1&limit=5&keyword=Hongbao) |
 
-[View the records in my portfolio](https://tedinroc.github.io/#recognition)
+[Browse the award records](https://tedinroc.github.io/#recognition)
 
-## Recent work
+## More projects
 
-- <a name="civicairlock"></a>**CivicAirlock Commons.** Wraps any standard MCP `stdio` server in a zero-dependency local intent firewall with bilingual WCAG 2.2 AA human veto and offline-verifiable SHA-256 audit receipts (36/36 red-team scenarios pass, <0.3 ms median rule latency). [Try the verifier](https://civicairlock.pages.dev/) · [Code](https://github.com/tedinroc/civicairlock)
-- <a name="clawfence"></a>**ClawFence.** An OpenClaw plugin that checks every tool call against a task-derived intent card and escalates ambiguous actions to a one-tap arbiter with hash-chained audit logs. [Release & demo](https://github.com/tedinroc/clawfence/releases/tag/v0.1.0) · [Code](https://github.com/tedinroc/clawfence)
-- <a name="gapcaster-small"></a>**GapCaster Small.** Active continuation of GapCaster on ≤10B open models (`Qwen3.5-9B`, `Qwen3-VL-8B`, and `Qwen3-TTS-1.7B`) with Taiwanese Mandarin narration and a local Describer Web Studio. [Project page](https://tedinroc.github.io/gapcaster-small/) · [Listening pilot](https://ad-listen.pages.dev/) · [Code](https://github.com/tedinroc/gapcaster-small)
-- <a name="try-zerodrain-on-testnet"></a>**ZeroDrain.** Change the withdrawal address and watch the vault refuse it. Once the circuit breaker trips, a previously enrolled passkey can release funds only to a preset recovery address. [Try it on testnet](https://zerodrain-monad.pages.dev/) · [Code](https://github.com/tedinroc/zerodrain-monad)
-- <a name="watch-the-hongbao-demo"></a>**Hongbao.** Friends open a group-chat link to claim equal shares of an MUSD red packet. The two-minute film follows a real transfer in the capped Mezo mainnet beta, including BTC for gas. [Watch the film](https://hongbao.trytry.net/video/) · [Code](https://github.com/tedinroc/hongbao)
+- <a name="remote-hands"></a>**[Remote Hands](https://github.com/tedinroc/remote-hands)** · [Replay a Linux repair](https://tedinroc.github.io/remote-hands/) using only console screenshots and keystrokes. A separate probe checks the data after reboot.
+- <a name="clawfence"></a>**[ClawFence](https://github.com/tedinroc/clawfence)** · [See the OpenClaw plugin](https://github.com/tedinroc/clawfence/releases/tag/v0.1.0) pause a tool call for human review when the task is ambiguous.
+- **[TensorPlan](https://github.com/tedinroc/tensorplan)** · Run `make verify-pte` to check whether a smaller memory plan changes an ExecuTorch model’s output.
+- <a name="try-zerodrain-on-testnet"></a>**[ZeroDrain](https://github.com/tedinroc/zerodrain-monad)** · [Try the testnet vault](https://zerodrain-monad.pages.dev/). In an emergency, a passkey can send funds only to a preset address.
+- <a name="upgrade-airlock"></a>**[Upgrade Airlock](https://github.com/tedinroc/upgrade-airlock)** · [Watch a proxy upgrade](https://upgrade-airlock.pages.dev/video/) wait for both a cooldown and onchain clearance.
 
 <a name="voice-and-ai-agents"></a>
 <a name="earlier-onchain-work"></a>
 
-## More projects to explore
+<details>
+<summary>More demos in voice, payments and visualization</summary>
 
-- <a name="remote-hands"></a>**Remote Hands** repairs a Linux test server from console screenshots and keystrokes. A separate probe reboots it and checks SSH access and data integrity. [Replay a repair](https://tedinroc.github.io/remote-hands/) · [Code](https://github.com/tedinroc/remote-hands)
-- <a name="isotherm"></a>**Isotherm** settles city-temperature markets against airport weather reports. Its MetaMask Agent Wallet plugin gives agents access to the order book. [Explore a market](https://tedinroc.github.io/isotherm/) · [Code](https://github.com/tedinroc/isotherm)
-- <a name="upgrade-airlock"></a>**Upgrade Airlock** holds a proxy upgrade until the cooldown expires and onchain clearance is granted. [Watch the demo](https://upgrade-airlock.pages.dev/video/) · [Code](https://github.com/tedinroc/upgrade-airlock)
-- <a name="undo-for-bitcoin"></a>**Undo for Bitcoin** lets a phone passkey cancel a pending spend during a public waiting period. [Try the testnet demo](https://undo-btc.pages.dev/) · [Code](https://github.com/tedinroc/undo)
-- **KAIKŌ** takes restaurant orders by voice and checks prices before accepting each order. [Watch an order](https://tedinroc.github.io/kaiko/)
-- **Voice-agent watch** connects an ESP32-S3 watch to a voice gateway I wrote in Go. [See the prototype](https://tedinroc.github.io/watch/)
-- **EARTHRISE** uses real elevation data to render the lunar surface in a browser. [Explore the Moon](https://tedinroc.github.io/earthrise/) · [Tripo showcase](https://developers.tripo3d.com/en/showcase/earthrise)
+- <a name="isotherm"></a>**[Isotherm](https://github.com/tedinroc/isotherm)** · [Explore a temperature market](https://tedinroc.github.io/isotherm/) that settles against airport weather reports.
+- <a name="watch-the-hongbao-demo"></a>**[Hongbao](https://github.com/tedinroc/hongbao)** · [Watch a group split a red packet](https://hongbao.trytry.net/video/) in the capped Mezo mainnet beta.
+- <a name="undo-for-bitcoin"></a>**[Undo for Bitcoin](https://github.com/tedinroc/undo)** · [Cancel a pending testnet spend](https://undo-btc.pages.dev/) with a phone passkey.
+- **[KAIKŌ](https://tedinroc.github.io/kaiko/)** · Follow a voice order from the restaurant counter to the price check.
+- **[Voice-agent watch](https://tedinroc.github.io/watch/)** · See an ESP32-S3 watch connected to a voice gateway I wrote in Go.
+- **[EARTHRISE](https://tedinroc.github.io/earthrise/)** · Explore lunar terrain in the browser using real elevation data. [Tripo showcase](https://developers.tripo3d.com/en/showcase/earthrise)
+
+</details>
 
 ## How I build
 
-I architect the systems, write and audit critical paths, build deterministic test and fault-injection harnesses, and review every diff before shipping. I actively use AI coding agents (Claude Code, Codex, Qoder) in my workflow—which also drives my focus on reproducible benchmarks, adversarial code review, and catching subtle LLM failure modes in code and Mandarin/English outputs. If a demo breaks, an issue in its repository with steps to reproduce it is welcome.
+I test GapCaster’s verifier by planting mistakes in the narration. In [one English clip](https://github.com/tedinroc/gapcaster-small#results-on-small-models-laptop-in-sample--2-held-out-taiwanese-shorts), the 8B verifier caught 18 of 19 obvious errors and missed all five verb swaps. That’s the kind of detail I check in both English and Mandarin.
 
-[Portfolio](https://tedinroc.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [X](https://x.com/tedinroc) · [tedinroc@gmail.com](mailto:tedinroc@gmail.com)
+I design the systems and write and audit the critical code. I build deterministic tests and reproducible benchmarks, then review every diff before release. I use Claude Code, Codex and Qoder to help with implementation.
 
-[Cover spectrogram from GapCaster’s AD006 narration](https://github.com/tedinroc/gapcaster/blob/main/samples/tears-of-steel-0-140/lines/AD006.wav) · [Portfolio image credits](https://tedinroc.github.io/assets/portfolio/credits.txt)
+If a description misses something, [send the title, timestamp and language](https://github.com/tedinroc/gapcaster-small/issues/new). For other projects, please include steps to reproduce the issue.
+
+[Follow my work on X](https://x.com/tedinroc) · [Portfolio](https://tedinroc.github.io/) · [LinkedIn](https://www.linkedin.com/in/tedinroc) · [tedinroc@gmail.com](mailto:tedinroc@gmail.com)
+
+[Hear the voice behind the cover · GapCaster AD006](https://github.com/tedinroc/gapcaster/blob/main/samples/tears-of-steel-0-82/lines/AD006.wav) · [Image credits](https://tedinroc.github.io/assets/portfolio/credits.txt)
